@@ -95,6 +95,15 @@ async function fetchContributedTo(login) {
   return user.repositoriesContributedTo.totalCount;
 }
 
+async function fetchAuthoredCommits(login) {
+  const res = await fetch(`https://api.github.com/search/commits?q=author:${encodeURIComponent(login)}&per_page=1`, {
+    headers: { ...headers, accept: 'application/vnd.github.cloak-preview+json' },
+  });
+  const body = await res.json();
+  if (!res.ok) throw new Error(`search/commits ${res.status}: ${body.message ?? ''}`);
+  return body.total_count;
+}
+
 async function fetchLanguages(login) {
   const bytes = {};
   const colors = {};
@@ -175,6 +184,12 @@ async function main() {
   const profile = await fetchProfile(LOGIN);
   const startYear = new Date(profile.createdAt).getUTCFullYear();
   const contributions = await fetchContributions(LOGIN, startYear, now);
+  let commits = contributions.commits;
+  try {
+    commits = await fetchAuthoredCommits(LOGIN);
+  } catch (e) {
+    console.warn(`authored-commit search failed, using contribution commits: ${e.message}`);
+  }
   const authored = await fetchAuthoredTotals(LOGIN);
   const contributedTo = await fetchContributedTo(LOGIN);
   const langs = await fetchLanguages(LOGIN);
@@ -183,7 +198,7 @@ async function main() {
   const out = {
     name: profile.name || LOGIN,
     login: profile.login,
-    commits: contributions.commits,
+    commits,
     prs: authored.prs,
     issues: authored.issues,
     reviews: contributions.reviews,
