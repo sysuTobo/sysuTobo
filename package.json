@@ -1,0 +1,17 @@
+{
+  "name": "sysutobo-profile",
+  "version": "1.0.0",
+  "description": "sysuTobo's GitHub profile README - activity stats card rendered to PNG.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

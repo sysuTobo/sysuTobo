@@ -1,0 +1,94 @@
+{
+  "name": "BoHao Tu",
+  "login": "sysuTobo",
+  "commits": 16,
+  "prs": 75,
+  "issues": 38,
+  "reviews": 12,
+  "contributedTo": 19,
+  "currentStreak": 6,
+  "longestStreak": 8,
+  "contribYear": 165,
+  "week": [
+    {
+      "day": "Tue",
+      "date": "2026-12-01",
+      "count": 0
+    },
+    {
+      "day": "Wed",
+      "date": "2026-12-02",
+      "count": 3
+    },
+    {
+      "day": "Thu",
+      "date": "2026-12-03",
+      "count": 2
+    },
+    {
+      "day": "Fri",
+      "date": "2026-12-04",
+      "count": 4
+    },
+    {
+      "day": "Sat",
+      "date": "2026-12-05",
+      "count": 6
+    },
+    {
+      "day": "Sun",
+      "date": "2026-12-06",
+      "count": 13
+    },
+    {
+      "day": "Mon",
+      "date": "2026-12-07",
+      "count": 3
+    }
+  ],
+  "weekStart": "Dec 1",
+  "weekEnd": "Dec 7",
+  "langs": [
+    {
+      "name": "C",
+      "pct": 32.1,
+      "color": "#555555"
+    },
+    {
+      "name": "Cuda",
+      "pct": 30.1,
+      "color": "#3A4E3A"
+    },
+    {
+      "name": "Python",
+      "pct": 17.2,
+      "color": "#3572A5"
+    },
+    {
+      "name": "Haskell",
+      "pct": 12.7,
+      "color": "#5e5086"
+    },
+    {
+      "name": "C++",
+      "pct": 4.3,
+      "color": "#f34b7d"
+    },
+    {
+      "name": "Rust",
+      "pct": 1.2,
+      "color": "#dea584"
+    },
+    {
+      "name": "CMake",
+      "pct": 1.1,
+      "color": "#DA3434"
+    },
+    {
+      "name": "Java",
+      "pct": 1.1,
+      "color": "#b07219"
+    }
+  ],
+  "updatedAt": "2026-12-07T19:09:37.190Z"
+}
