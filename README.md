@@ -8,7 +8,7 @@
   <a href="https://github.com/sysuTobo">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.png">
-      <img src="assets/stats-light.png" alt="BoHao Tu (@sysuTobo) GitHub stats: commits, pull requests, issues, reviews, top languages, and this week's contributions" width="860">
+      <img src="assets/stats-light.png" alt="BoHao Tu (@sysuTobo) GitHub stats: commits, merged pull requests, issues, reviews, top languages, and this week's contributions" width="860">
     </picture>
   </a>
 </p>

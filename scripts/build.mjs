@@ -9,7 +9,7 @@ const MOCK = {
   name: 'BoHao Tu',
   login: 'sysuTobo',
   commits: 0,
-  prs: 0,
+  mergedPrs: 0,
   issues: 0,
   reviews: 0,
   contributedTo: 0,
@@ -125,7 +125,7 @@ function icon(kind, cx, cy, color) {
 
 const KPI = [
   { kind: 'commit', label: 'COMMITS', key: 'commits', color: 'commits' },
-  { kind: 'pr', label: 'PULL REQUESTS', key: 'prs', color: 'prs' },
+  { kind: 'pr', label: 'MERGED', key: 'mergedPrs', color: 'prs' },
   { kind: 'issue', label: 'ISSUES', key: 'issues', color: 'issues' },
   { kind: 'review', label: 'REVIEWS', key: 'reviews', color: 'reviews' },
 ];

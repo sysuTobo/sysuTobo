@@ -77,11 +77,11 @@ async function fetchAuthoredTotals(login) {
   const { user } = await gql(
     `query($login:String!){ user(login:$login){
       issues { totalCount }
-      pullRequests { totalCount }
+      pullRequests(states: MERGED) { totalCount }
     } }`,
     { login },
   );
-  return { prs: user.pullRequests.totalCount, issues: user.issues.totalCount };
+  return { mergedPrs: user.pullRequests.totalCount, issues: user.issues.totalCount };
 }
 
 async function fetchContributedTo(login) {
@@ -199,7 +199,7 @@ async function main() {
     name: profile.name || LOGIN,
     login: profile.login,
     commits,
-    prs: authored.prs,
+    mergedPrs: authored.mergedPrs,
     issues: authored.issues,
     reviews: contributions.reviews,
     contributedTo,
@@ -215,7 +215,7 @@ async function main() {
     'wrote assets/stats-data.json',
     JSON.stringify({
       commits: out.commits,
-      prs: out.prs,
+      mergedPrs: out.mergedPrs,
       issues: out.issues,
       reviews: out.reviews,
       contributedTo: out.contributedTo,
