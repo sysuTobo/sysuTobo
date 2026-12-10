@@ -3,18 +3,13 @@
   "login": "sysuTobo",
   "commits": 136,
   "mergedPrs": 45,
-  "issues": 38,
-  "reviews": 12,
+  "issues": 40,
+  "reviews": 13,
   "contributedTo": 19,
-  "currentStreak": 7,
+  "currentStreak": 1,
   "longestStreak": 8,
-  "contribYear": 173,
+  "contribYear": 174,
   "week": [
-    {
-      "day": "Thu",
-      "date": "2026-12-03",
-      "count": 2
-    },
     {
       "day": "Fri",
       "date": "2026-12-04",
@@ -44,10 +39,15 @@
       "day": "Wed",
       "date": "2026-12-09",
       "count": 0
+    },
+    {
+      "day": "Thu",
+      "date": "2026-12-10",
+      "count": 1
     }
   ],
-  "weekStart": "Dec 3",
-  "weekEnd": "Dec 9",
+  "weekStart": "Dec 4",
+  "weekEnd": "Dec 10",
   "langs": [
     {
       "name": "C",
@@ -90,5 +90,5 @@
       "color": "#b07219"
     }
   ],
-  "updatedAt": "2026-12-09T17:56:42.835Z"
+  "updatedAt": "2026-12-10T19:43:36.642Z"
 }
