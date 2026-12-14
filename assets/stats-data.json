@@ -1,20 +1,15 @@
 {
   "name": "BoHao Tu",
   "login": "sysuTobo",
-  "commits": 138,
-  "mergedPrs": 47,
-  "issues": 43,
+  "commits": 140,
+  "mergedPrs": 49,
+  "issues": 45,
   "reviews": 13,
   "contributedTo": 20,
-  "currentStreak": 4,
+  "currentStreak": 5,
   "longestStreak": 8,
-  "contribYear": 184,
+  "contribYear": 191,
   "week": [
-    {
-      "day": "Mon",
-      "date": "2026-12-07",
-      "count": 4
-    },
     {
       "day": "Tue",
       "date": "2026-12-08",
@@ -44,10 +39,15 @@
       "day": "Sun",
       "date": "2026-12-13",
       "count": 4
+    },
+    {
+      "day": "Mon",
+      "date": "2026-12-14",
+      "count": 7
     }
   ],
-  "weekStart": "Dec 7",
-  "weekEnd": "Dec 13",
+  "weekStart": "Dec 8",
+  "weekEnd": "Dec 14",
   "langs": [
     {
       "name": "C",
@@ -90,5 +90,5 @@
       "color": "#b07219"
     }
   ],
-  "updatedAt": "2026-12-13T19:07:14.991Z"
+  "updatedAt": "2026-12-14T20:55:11.788Z"
 }
