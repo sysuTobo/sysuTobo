@@ -11,11 +11,6 @@
   "contribYear": 196,
   "week": [
     {
-      "day": "Thu",
-      "date": "2026-12-10",
-      "count": 1
-    },
-    {
       "day": "Fri",
       "date": "2026-12-11",
       "count": 4
@@ -44,10 +39,15 @@
       "day": "Wed",
       "date": "2026-12-16",
       "count": 3
+    },
+    {
+      "day": "Thu",
+      "date": "2026-12-17",
+      "count": 0
     }
   ],
-  "weekStart": "Dec 10",
-  "weekEnd": "Dec 16",
+  "weekStart": "Dec 11",
+  "weekEnd": "Dec 17",
   "langs": [
     {
       "name": "C",
@@ -90,5 +90,5 @@
       "color": "#b07219"
     }
   ],
-  "updatedAt": "2026-12-16T15:24:51.275Z"
+  "updatedAt": "2026-12-17T10:58:33.132Z"
 }
