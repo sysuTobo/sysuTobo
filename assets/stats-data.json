@@ -6,15 +6,10 @@
   "issues": 45,
   "reviews": 14,
   "contributedTo": 20,
-  "currentStreak": 7,
+  "currentStreak": 0,
   "longestStreak": 8,
   "contribYear": 196,
   "week": [
-    {
-      "day": "Fri",
-      "date": "2026-12-11",
-      "count": 4
-    },
     {
       "day": "Sat",
       "date": "2026-12-12",
@@ -44,10 +39,15 @@
       "day": "Thu",
       "date": "2026-12-17",
       "count": 0
+    },
+    {
+      "day": "Fri",
+      "date": "2026-12-18",
+      "count": 0
     }
   ],
-  "weekStart": "Dec 11",
-  "weekEnd": "Dec 17",
+  "weekStart": "Dec 12",
+  "weekEnd": "Dec 18",
   "langs": [
     {
       "name": "C",
@@ -90,5 +90,5 @@
       "color": "#b07219"
     }
   ],
-  "updatedAt": "2026-12-17T10:58:33.132Z"
+  "updatedAt": "2026-12-18T10:35:02.101Z"
 }
